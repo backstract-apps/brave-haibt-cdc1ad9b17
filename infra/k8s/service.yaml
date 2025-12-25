@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: brave-haibt-cdc1ad9b17-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: brave-haibt-cdc1ad9b17
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
